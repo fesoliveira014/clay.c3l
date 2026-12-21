@@ -2,6 +2,7 @@
   "provides": "clay",
   "sources": [ "src/**" ],
   "c-sources": [ "csrc/clay.c" ],
+  "cflags": "-O2",
   "targets": {
     "linux-x64": { "dependencies": [], "linked-libraries": [] },
     "windows-x64": { "wincrt": "static", "dependencies": [], "linked-libraries": [] }
